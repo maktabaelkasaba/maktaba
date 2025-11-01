@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة القصبة - مستلزمات وخدمات</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif; 
+            direction: rtl; 
+            scroll-behavior: smooth;
+        }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-slide-in { animation: slideIn 1s ease-out forwards; }
+        .hero-bg {
+            background-image: url('https://cdn.pixabay.com/photo/2016/11/29/05/23/library-1867160_1280.jpg'); 
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 flex flex-col min-h-screen">
+
+    <header class="bg-gray-900 text-white shadow-xl py-4 w-full">
+        <nav class="container mx-auto flex flex-col md:flex-row items-center justify-between px-6">
+            <a href="#hero" class="text-3xl font-extrabold mb-4 md:mb-0 hover:text-gray-400 transition-colors duration-300">
+                مكتبة القصبة
+            </a>
+            <ul class="flex flex-wrap justify-center gap-x-8 gap-y-2 text-lg font-medium">
+                <li><a href="#hero" class="hover:text-gray-400 transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-white">الرئيسية</a></li>
+                <li><a href="#services" class="hover:text-gray-400 transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-white">خدماتنا</a></li>
+                <li><a href="#social-contact" class="hover:text-gray-400 transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-white">تواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="relative bg-white py-32 flex items-center justify-center text-center overflow-hidden border-b-4 border-gray-900">
+        <div class="absolute inset-0 hero-bg bg-cover bg-center opacity-10"></div>
+        <div class="relative z-10 px-6 max-w-4xl">
+            <p class="text-xl text-gray-600 mb-4 animate-slide-in" style="animation-delay: 0.2s;">
+                "للنجاح أدوات وللأناقة لمسة"
+            </p>
+            <h2 class="text-6xl md:text-7xl font-extrabold leading-tight mb-8 text-gray-900 animate-slide-in">
+                مرحباً بكم في <span class="text-indigo-600">مكتبة القصبة</span>
+            </h2>
+            <a href="#services" class="inline-block bg-gray-900 text-white font-bold py-3 px-10 rounded-full shadow-lg hover:bg-gray-700 transition-transform transform hover:scale-105 duration-300 ease-in-out text-lg animate-slide-in" style="animation-delay: 0.4s;">
+                اكتشف خدماتنا
+            </a>
+        </div>
+    </section>
+    
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h3 class="text-4xl font-bold text-center text-gray-900 mb-12 border-b-2 border-indigo-600 pb-3">خدماتنا ومنتجاتنا 📦</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+                
+                <div class="p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-500 bg-white border-t-4 border-pink-600">
+                    <i class="fas fa-spray-can text-5xl text-pink-600 mb-4"></i>
+                    <h4 class="text-2xl font-bold mb-2 text-gray-900">عطور وشامبو فاخر</h4>
+                    <p class="text-gray-600">منتجات عناية شخصية وعطور حصرية ومختارة بعناية.</p>
+                </div>
+                
+                <div class="p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-500 bg-white border-t-4 border-indigo-600">
+                    <i class="fas fa-pencil-ruler text-5xl text-indigo-600 mb-4"></i>
+                    <h4 class="text-2xl font-bold mb-2 text-gray-900">أدوات مدرسية ومكتبية</h4>
+                    <p class="text-gray-600">كل ما يلزم الطالب والموظف بأفضل جودة وأسعار.</p>
+                </div>
+                
+                <div class="p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-500 bg-white border-t-4 border-indigo-600">
+                    <i class="fas fa-print text-5xl text-indigo-600 mb-4"></i>
+                    <h4 class="text-2xl font-bold mb-2 text-gray-900">طباعة وتصوير سريع</h4>
+                    <p class="text-gray-600">خدمات طباعة رقمية وتصوير المستندات بفعالية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="social-contact" class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-6 max-w-5xl text-center">
+            <h3 class="text-4xl font-bold mb-12 border-b-2 border-white pb-3">تواصل معنا 🌐</h3>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 mb-12">
+                
+                <a href="https://wa.me/213799939953" target="_blank" rel="noopener noreferrer"
+                    class="flex flex-col items-center p-4 rounded-lg bg-green-500 hover:bg-green-600 transition-all shadow-md">
+                    <i class="fab fa-whatsapp text-3xl mb-2"></i>
+                    <span class="text-sm font-semibold">واتساب</span>
+                </a>
+                
+                <a href="https://www.facebook.com/share/1MiKyc7r3u/" target="_blank" rel="noopener noreferrer"
+                    class="flex flex-col items-center p-4 rounded-lg bg-blue-600 hover:bg-blue-700 transition-all shadow-md">
+                    <i class="fab fa-facebook-f text-3xl mb-2"></i>
+                    <span class="text-sm font-semibold">فيسبوك</span>
+                </a>
+
+                <a href="mailto:kasbah.library@example.com"
+                    class="flex flex-col items-center p-4 rounded-lg bg-red-600 hover:bg-red-700 transition-all shadow-md">
+                    <i class="fas fa-envelope text-3xl mb-2"></i>
+                    <span class="text-sm font-semibold">الإيميل</span>
+                </a>
+
+                <a href="tel:+213799939953"
+                    class="flex flex-col items-center p-4 rounded-lg bg-gray-700 hover:bg-gray-600 transition-all shadow-md">
+                    <i class="fas fa-phone text-3xl mb-2"></i>
+                    <span class="text-sm font-semibold">هاتف</span>
+                </a>
+
+                <a href="https://maps.app.goo.gl/uthtsoJ336TjhA9fA" target="_blank" rel="noopener noreferrer"
+                    class="flex flex-col items-center p-4 rounded-lg bg-indigo-600 hover:bg-indigo-700 transition-all shadow-md">
+                    <i class="fas fa-map-marker-alt text-3xl mb-2"></i>
+                    <span class="text-sm font-semibold">الموقع الجغرافي</span>
+                </a>
+            </div>
+
+            <p class="text-sm text-gray-400">نحن بانتظار زيارتكم في أي وقت خلال ساعات العمل!</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-6 border-t border-gray-800">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-md font-semibold mb-1">مكتبة القصبة - مصدرك للأدوات والجمال</p>
+            <p class="text-sm">جميع الحقوق محفوظة © 2024</p>
+        </div>
+    </footer>
+
+</body>
+</html>
